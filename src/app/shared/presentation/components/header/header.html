@@ -1,0 +1,10 @@
+<mat-toolbar>
+    <mat-toolbar-row>
+        <h1>Learning ACME</h1>
+        <div class="mat-spacer"></div>
+        @for (option of options; track option.label){
+        <a mat-button [routerLink]="option.link" routerLinkActive="active">{{option.label | translate}}</a>
+        }
+        <app-language />
+    </mat-toolbar-row>
+</mat-toolbar>
